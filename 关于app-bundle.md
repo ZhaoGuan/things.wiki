@@ -12,3 +12,5 @@ bundletool build-apks --bunlde=<bundle_name>.aab --output=./<bundle_name>.apks
 
 安装命令  
 bundletool install-apks --apks=<bundle_name>.apks  
+
+使用Bundle测试的时候需要插上机器安装  
